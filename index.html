@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>André Henriques — Engenheiro Biomédico</title>
+  <meta name="description" content="André Henriques — Engenheiro Biomédico | Apaixonado pela inovação na saúde. Portfólio e contacto." />
+  <style>
+    :root{
+      --bg:#f6f9fb;
+      --card:#ffffff;
+      --accent:#0b6cf2;
+      --muted:#667085;
+      --radius:14px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; background:var(--bg); color:#0f1724}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--maxw);margin:36px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#6fd3ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{padding:8px 12px;border-radius:8px;font-weight:600;color:var(--muted)}
+    nav a.primary{background:transparent;border:1px solid transparent}
+    nav a:hover{color:var(--accent)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.8),rgba(255,255,255,0.95));padding:32px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(15,23,36,0.06)}
+    h1{margin:0;font-size:28px}
+    .title-sub{color:var(--accent);font-weight:700;margin-top:8px}
+    .tagline{margin-top:18px;color:var(--muted);line-height:1.6}
+    .cta{display:flex;gap:12px;margin-top:20px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:10px;font-weight:700;border:1px solid transparent}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,108,242,0.14)}
+
+    /* Profile box */
+    .profile{background:var(--card);padding:28px;border-radius:12px;display:flex;flex-direction:column;gap:14px;align-items:center;box-shadow:0 6px 20px rgba(15,23,36,0.04)}
+    .avatar{width: 120px;
+            height: 120px;
+            border-radius: 999px;
+            object-fit: cover;
+            border: 3px solid #e5eaf1;
+            box-shadow: 0 4px 12px rgba(15, 23, 36, 0.08);}
+    .profile h3{margin:0}
+    .profile p{margin:0;color:var(--muted);text-align:center}
+
+    /* Sections */
+    section{margin-top:32px}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(15,23,36,0.04)}
+    h2{margin:0 0 12px 0}
+    p{margin:0;color:var(--muted);line-height:1.6}
+
+    /* Contact */
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    .small{font-size:14px;color:var(--muted)}
+
+    footer{margin-top:36px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .profile{order:-1}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>AH</div>
+        <div>
+          <div style="font-weight:800">André Henriques</div>
+          <div class="small">Engenheiro Biomédico — Inovação em Saúde</div>
+        </div>
+      </div>
+      <nav aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="experiencia.html">Experiência</a></li>
+          <li><a href="competencias.html">Competências</a></li>
+          <li><a class="primary" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <div class="hero-card">
+          <h1>André Henriques</h1>
+          <div class="title-sub">Engenheiro Biomédico | Apaixonado pela inovação na saúde</div>
+
+          <p class="tagline">O meu objetivo é contribuir para o desenvolvimento de soluções médicas que melhorem a qualidade de vida dos pacientes e tornem os cuidados de saúde mais humanos, eficientes e acessíveis.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="experiencia.html">Ver experiência</a>
+            <a class="btn btn-ghost" href="competencias.html">Ver competências</a>
+            <a class="btn" href="#contacto">Entrar em contacto</a>
+          </div>
+
+        </div>
+
+        <aside class="profile">
+          <img src="andre.jpg" alt="Foto de André Henriques" class="avatar">
+          <h3>André Henriques</h3>
+          <p>Engenheiro Biomédico com experiência em imagiologia médica e produção de equipamentos médicos.</p>
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <a class="btn btn-ghost" href="mailto:andrehenriques68@gmail.com">andrehenriques68@gmail.com</a>
+            <a class="btn" href="https://www.linkedin.com/in/andr%C3%A9-henriques-95b7961b8/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </aside>
+      </div>
+
+      <section id="sobre" class="grid-2">
+        <div class="card">
+          <h2>Sobre mim</h2>
+          <p>Sou Engenheiro Biomédico com experiência em imagiologia médica e produção de equipamentos médicos. Ao longo do meu percurso, desenvolvi uma forte sensibilidade para o detalhe e para a qualidade, procurando sempre compreender como a tecnologia pode apoiar os profissionais de saúde e proporcionar diagnósticos mais precisos. Acredito que o verdadeiro impacto da engenharia biomédica está na sua capacidade de unir ciência, tecnologia e empatia — criando soluções que realmente fazem a diferença na vida das pessoas.</p>
+        </div>
+
+        <div class="card">
+          <h2>Projetos & Interesses</h2>
+          <p>Tenho um interesse especial em comunicar e partilhar conhecimento sobre imagiologia médica. No meu perfil de LinkedIn, criei uma série de publicações que exploram o funcionamento e as aplicações de tecnologias como o raio‑X, TAC, ressonância magnética e ultrassonografia — com o objetivo de aproximar a ciência das pessoas e despertar curiosidade sobre o papel da engenharia na medicina moderna.</p>
+          <p style="margin-top:10px">A minha experiência prática como auxiliar de saúde permitiu‑me compreender de perto as necessidades reais dos pacientes e das equipas clínicas — desde a empatia no contacto humano até à importância dos equipamentos funcionarem de forma segura e fiável. Essa vivência reforçou a minha motivação para continuar a crescer no setor biomédico, desenvolvendo soluções que melhoram o bem‑estar e o cuidado de cada paciente.</p>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <div class="card">
+          <h2>Contacto</h2>
+          <div class="contact-list">
+            <div><strong>Email:</strong> <a href="mailto:andrehenriques68@gmail.com">andrehenriques68@gmail.com</a></div>
+            <div><strong>Telefone:</strong> <a href="tel:+351963408062">+351 963 408 062</a></div>
+            <div><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/andr%C3%A9-henriques-95b7961b8/" target="_blank" rel="noopener">www.linkedin.com/in/andr%C3%A9-henriques-95b7961b8/</a></div>
+          </div>
+          <p class="small" style="margin-top:12px">Se quiseres saber mais sobre o meu percurso ou falar sobre um novo projeto, terei todo o gosto em conversar.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      Feito com ❤️ por André Henriques — dedicado a unir saúde e tecnologia.
+    </footer>
+  </div>
+
+  <script>
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
